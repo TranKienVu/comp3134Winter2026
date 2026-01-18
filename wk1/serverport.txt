@@ -1,0 +1,17 @@
+Sercer Port is a logical endpoint on a server used to identify a specific service or process.
+
+The server port range is the set of numbers that a server port can have.
+
+A server port number is represented using 16 bits. This means the port number can have any value from 0 to 65536 because 2 to the power of 16 = 65536
+
+10 common server ports:
+-1. Port 20: used for FTP data transfer
+-2. Port 21: used for FTP control commands
+-3. Port 22: used for SSH to access servers securely
+-4. Port 23: used for Telnet, which allows remote login.
+-5. Port 25: used for SMTP to send emails.
+-6. Port 53: used for DNS to resolve domain names.
+-7. Port 80: used for HTTP, the standard web traffic protocol.
+-8. Port 110: used for POP3 to retrieve emails from a server.
+-9. Port 143: used for IMAP to access emails while keeping them on the server.
+-10. Port 443: used for HTTPS, which is secure web traffic.
