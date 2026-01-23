@@ -1,0 +1,70 @@
+Github.com - 
+    Registered On: 2007-10-09
+    Expires On: 2026-10-09
+    Updated On: 2024-09-07
+    Status:
+        -client delete prohibited
+        -client transfer prohibited
+        -client update prohibited
+    Name Servers:
+        -dns1.p08.nsone.net
+        -dns2.p08.nsone.net
+        -dns3.p08.nsone.net
+        -dns4.p08.nsone.net
+        -ns-1283.awsdns-32.org
+        -ns-1707.awsdns-21.co.uk
+        -ns-421.awsdns-52.com
+        -ns-520.awsdns-01.net
+
+Gsap.com - 
+    Registered On: 2001-05-02
+    Expires On: 2027-08-21
+    Updated On: 2025-07-31
+    Status:
+        -client delete prohibited
+        -client transfer prohibited
+        -client update prohibited
+    Name Servers:
+        -heidi.ns.cloudflare.com
+        -jerome.ns.cloudflare.com
+
+Tailwindcss.com -
+    Registered On: 2017-07-20
+    Expires On: 2032-07-20
+    Updated On: 2023-01-05
+    Status:
+        -client transfer prohibited
+        -client update prohibited
+    Name Servers:
+        -anuj.ns.cloudflare.com
+        -roxy.ns.cloudflare.com
+
+Leetcode.com -
+    Registered On: 2010-07-11
+    Expires On: 2034-07-11
+    Updated On: 2025-03-25
+    Status:
+        -client delete prohibited
+        -client renew prohibited
+        -client transfer prohibited
+        -client update prohibited
+    Name Servers:
+        -melinda.ns.cloudflare.com
+        -rob.ns.cloudflare.com
+
+Apple.com - 
+    Registered On: 1987-02-19
+    Expires On: 2026-02-20
+    Updated On: 2025-01-21
+    Status:
+        -client delete prohibited
+        -client transfer prohibited
+        -client update prohibited
+        -server delete prohibited
+        -server transfer prohibited
+        -server update prohibited
+    Name Servers:
+        -a.ns.apple.com
+        -b.ns.apple.com
+        -c.ns.apple.com
+        -d.ns.apple.com

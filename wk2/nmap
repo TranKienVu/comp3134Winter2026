@@ -1,0 +1,42 @@
+nmap 104.91.14.155
+    Starting Nmap 7.94SVN ( https://nmap.org ) at 2026-01-23 22:15 UTC
+    Nmap scan report for a104-97-14-155.deploy.static.akamaitechnologies.com (104.97.14.155)
+    Host is up (0.093s latency).
+    Not shown: 998 filtered tcp ports (no-response)
+    PORT    STATE SERVICE
+    80/tcp  open  http
+    443/tcp open  https
+
+    Nmap done: 1 IP address (1 host up) scanned in 7.66 seconds
+
+nmap -p 80 104.97.14.155
+    Starting Nmap 7.94SVN ( https://nmap.org ) at 2026-01-23 22:18 UTC
+    Nmap scan report for a104-97-14-155.deploy.static.akamaitechnologies.com (104.97.14.155)
+    Host is up (0.093s latency).
+
+    PORT   STATE SERVICE
+    80/tcp open  http
+
+    Nmap done: 1 IP address (1 host up) scanned in 0.26 seconds
+
+nmap -p 20-500 104.97.14.155
+    Starting Nmap 7.94SVN ( https://nmap.org ) at 2026-01-23 22:26 UTC
+    Nmap scan report for a104-97-14-155.deploy.static.akamaitechnologies.com (104.97.14.155)
+    Host is up (0.093s latency).
+    Not shown: 479 filtered tcp ports (no-response)
+    PORT    STATE SERVICE
+    80/tcp  open  http
+    443/tcp open  https
+
+    Nmap done: 1 IP address (1 host up) scanned in 5.37 seconds
+
+nmap -F 104.97.14.155
+    Starting Nmap 7.94SVN ( https://nmap.org ) at 2026-01-23 22:28 UTC
+    Nmap scan report for a104-97-14-155.deploy.static.akamaitechnologies.com (104.97.14.155)
+    Host is up (0.093s latency).
+    Not shown: 98 filtered tcp ports (no-response)
+    PORT    STATE SERVICE
+    80/tcp  open  http
+    443/tcp open  https
+
+    Nmap done: 1 IP address (1 host up) scanned in 3.20 seconds
